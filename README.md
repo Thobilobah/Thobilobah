@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hey there, I'm Oluwatobiloba 👋
 
-<!--
-**Thobilobah/Thobilobah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Technical Support Engineer** with a passion for solving complex technical problems and building reliable cloud solutions.
 
-Here are some ideas to get you started:
+I enjoy working at the intersection of **Customer Support, Cloud Infrastructure, DevOps, and Software Engineering**, where I can combine technical troubleshooting with automation and continuous improvement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm working on
+- ☁️ Cloud & DevOps projects on AWS
+- 🐳 Docker & Kubernetes
+- ⚙️ Terraform & Infrastructure as Code
+- 🔄 CI/CD pipelines
+- 🤖 AI-assisted engineering workflows
+
+### 💡 Ask me about
+Azure • Linux • Git • Docker • Kubernetes • APIs • Technical Support • DevOps
+
+### 🌱 Currently learning
+AWS • Terraform • Kubernetes • Advanced DevOps Practices • Agentic AI
+
+### 📫 Connect with me
+- LinkedIn: *(https://www.linkedin.com/in/oluwatobiloba-taiwo)*
+
+### ⚽ Beyond Tech
+When I'm away from my keyboard, I enjoy watching football, playing video games, learning new technologies, watching movies, and spending time with friends.
